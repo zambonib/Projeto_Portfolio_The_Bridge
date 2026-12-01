@@ -890,6 +890,80 @@ const projectsDB = {
                 <p>• <strong>Production URL:</strong> <a href="https://dalzam.com.br/reformaja/" target="_blank" style="color: #38bdf8; text-decoration: underline; font-weight: 600;">dalzam.com.br/reformaja</a></p>
             `
         }
+    },
+
+    'ecoenergy': {
+        image: "../static/assets/EcoEnergy_ESG/EcoEnergy_Swagger.png",
+        video: null,
+        animation: null,
+
+        pt: {
+            title: "EcoEnergy ESG API — Eficiência Energética & Telemetria IoT (.NET 8)",
+            subtitle: "🌿 Meu Primeiro Projeto em .NET 8 • Global Solution CitizenTech FIAP • Swagger OpenAPI • JWT + RBAC • xUnit • Docker",
+            technologies: "C#, .NET 8 (ASP.NET Core Web API), Entity Framework Core, SQL Server 2022, In-Memory DB, MVVM, AutoMapper, JWT Bearer & RBAC, Swagger / OpenAPI 3.0, xUnit & Moq, RFC 7807, Docker & Docker Compose, Postman / Insomnia",
+            year: "2026",
+            description: `
+                <p><strong>Resumo & Marco Técnico (Primeiro Projeto em .NET 8):</strong> A <strong>EcoEnergy ESG API</strong> marca meu primeiro projeto corporativo desenvolvido em <strong>C# e .NET 8 (ASP.NET Core Web API)</strong>, criado no contexto do <strong>Global Solution CitizenTech da FIAP</strong>. O objetivo foi unir boas práticas de engenharia de software de nível de produção a um propósito concreto de sustentabilidade e governança energética.</p>
+
+                <p><strong>A Dor do Mercado & O Desafio ESG:</strong> Organizações e infraestruturas urbanas enfrentam hoje um inimigo invisível: o <strong>desperdício silencioso de energia</strong>. A falta de visibilidade em tempo real sobre o consumo elétrico, a ausência de alertas proativos quando limites sustentáveis são rompidos e a manutenção de equipamentos ligados ou em <em>stand-by</em> mesmo ociosos elevam drasticamente os custos operacionais (OpEx) e a pegada de carbono corporativa. Em um mercado cada vez mais exigente por métricas <strong>ESG (Environmental, Social, and Governance)</strong> auditáveis, transformar telemetria bruta em ação automatizada deixou de ser diferencial para se tornar necessidade.</p>
+
+                <p><strong>A Solução & Interface Interativa (Swagger / OpenAPI 3.0):</strong></p>
+                <p>Projetamos uma Web API RESTful versionada (<code>/api/v1/...</code>) estruturada sobre o padrão <strong>MVVM + Clean Architecture</strong> (Controllers, ViewModels, AutoMapper, Services, Repositories e Models), documentada de ponta a ponta via <strong>Swagger UI (OpenAPI 3.0)</strong> com autenticação <strong>Bearer JWT</strong> integrada diretamente na interface gráfica para testes imediatos dos 15 endpoints:</p>
+                <p>• <strong>Monitoramento e Telemetria IoT:</strong> Ingestão de consumo de dispositivos IoT com consultas otimizadas (<code>AsNoTracking()</code>), paginação server-side (<code>Skip</code>/<code>Take</code>) e metadados HATEOAS (<code>previousPageUrl</code>, <code>nextPageUrl</code>).</p>
+                <p>• <strong>Alertas Automáticos de Violação de Limites:</strong> Motor de regras que avalia a potência e o consumo acumulado frente ao limite sustentável (<code>LimiteConsumoKwh</code>), disparando alertas imediatos com fluxo de resolução e auditoria.</p>
+                <p>• <strong>Desligamento Inteligente (<em>Eco-Shutdown</em>):</strong> Endpoints dedicados para corte remoto individual ou varredura automatizada em lote de equipamentos ociosos, registrando energia poupada e redução de emissões.</p>
+                <p>• <strong>Dashboard ESG & Pegada de Carbono:</strong> Cálculo automático das emissões equivalentes (<strong>tCO₂e</strong>) utilizando os fatores oficiais do Sistema Interligado Nacional (SIN).</p>
+                <p>• <strong>Segurança (JWT + RBAC) & Tratamento Global:</strong> Controle de acesso por perfis (<code>operador</code>, <code>analista</code> e <code>gerente</code>) e middleware global de exceções no padrão <strong>RFC 7807 (Problem Details)</strong>.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/EcoEnergy_ESG/EcoEnergy_Swagger.png" class="img-float-right" alt="Interface Gráfica do Swagger UI - EcoEnergy ESG API em .NET 8">
+
+                <p><strong>Desafios Técnicos Superados na Jornada com .NET 8:</strong></p>
+                <p>• <strong>1. Conflito de Versões de SDK & CLI (.NET 8 vs .NET 10):</strong> Parte da equipe utilizava SDKs mais recentes (.NET 10), fazendo o <code>dotnet-ef</code> global baixar uma versão incompatível com o alvo <code>net8.0</code>. Padronizamos o <code>TargetFramework</code> em <code>net8.0</code>, fixamos o <code>dotnet-ef</code> na versão <code>8.0.10</code> e isolamos a execução em container Docker oficial (<code>mcr.microsoft.com/dotnet/aspnet:8.0</code>).</p>
+                <p>• <strong>2. Migrações EF Core em Tempo de Design:</strong> O Entity Framework Core exigia uma conexão ativa para gerar migrations localmente. Implementamos <code>IDesignTimeDbContextFactory&lt;DatabaseContext&gt;</code>, desacoplando o <em>design-time</em> e gerando também o script SQL completo para implantação.</p>
+                <p>• <strong>3. Banco de Dados Híbrido (SQL Server 2022 + In-Memory):</strong> Para conciliar persistência relacional corporativa com agilidade de avaliação, estruturamos suporte configurável no <code>appsettings.json</code> para rodar em <strong>SQL Server 2022</strong> (via Docker Compose) ou em modo <strong>In-Memory</strong> com <em>seed</em> automático.</p>
+                <p>• <strong>4. Testabilidade Ponta a Ponta (16/16 Testes xUnit):</strong> Estruturamos o <code>DbContext</code> com <code>virtual DbSet</code> para viabilizar mocks limpos com <strong>Moq</strong> e testes de integração HTTP reais usando <code>WebApplicationFactory&lt;Program&gt;</code>, validando autenticação JWT, versionamento e respostas 200 OK em todos os controllers.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <p><strong>Resultados & Entregáveis:</strong> Build concluído com <strong>0 erros</strong>, <strong>16/16 testes automatizados aprovados</strong>, containerização pronta com <strong>Dockerfile multi-stage</strong> e <strong>Docker Compose</strong>, coleções prontas para <strong>Postman</strong> e <strong>Insomnia</strong> e interface gráfica interativa no <strong>Swagger UI</strong>.</p>
+            `
+        },
+
+        en: {
+            title: "EcoEnergy ESG API — Energy Efficiency & IoT Telemetry (.NET 8)",
+            subtitle: "🌿 My First .NET 8 Project • FIAP Global Solution CitizenTech • Swagger OpenAPI • JWT + RBAC • xUnit • Docker",
+            technologies: "C#, .NET 8 (ASP.NET Core Web API), Entity Framework Core, SQL Server 2022, In-Memory DB, MVVM, AutoMapper, JWT Bearer & RBAC, Swagger / OpenAPI 3.0, xUnit & Moq, RFC 7807, Docker & Docker Compose, Postman / Insomnia",
+            year: "2026",
+            description: `
+                <p><strong>Overview & Milestone (First .NET 8 Project):</strong> The <strong>EcoEnergy ESG API</strong> is my first enterprise project built with <strong>C# and .NET 8 (ASP.NET Core Web API)</strong>, engineered for the <strong>FIAP Global Solution CitizenTech</strong> challenge. It combines production-grade software architecture with tangible environmental sustainability and energy governance.</p>
+
+                <p><strong>Market Pain & The ESG Challenge:</strong> Modern companies and smart cities face an invisible drain: <strong>silent energy waste</strong>. Lack of real-time power visibility, absence of proactive threshold alerts, and idle or stand-by equipment left running inflate operating costs (OpEx) and corporate carbon footprints. As investors and regulators increasingly demand auditable <strong>ESG (Environmental, Social, and Governance)</strong> metrics, converting raw IoT telemetry into automated energy reduction has become business-critical.</p>
+
+                <p><strong>Solution & Interactive Swagger UI (OpenAPI 3.0):</strong></p>
+                <p>We designed a versioned RESTful Web API (<code>/api/v1/...</code>) following <strong>MVVM + Clean Architecture</strong> (Controllers, ViewModels, AutoMapper, Services, Repositories, Models), fully documented via <strong>Swagger UI (OpenAPI 3.0)</strong> with built-in <strong>Bearer JWT</strong> authorization to test all 15 endpoints directly in the browser:</p>
+                <p>• <strong>IoT Telemetry & Monitoring:</strong> High-efficiency telemetry ingestion using <code>AsNoTracking()</code>, server-side pagination (<code>Skip</code>/<code>Take</code>), and HATEOAS metadata (<code>previousPageUrl</code>, <code>nextPageUrl</code>).</p>
+                <p>• <strong>Automated Threshold Alerts:</strong> Rules engine evaluating live consumption against sustainable limits (<code>LimiteConsumoKwh</code>), raising immediate alerts with full resolution tracking.</p>
+                <p>• <strong>Smart Idle Shutdown (<em>Eco-Shutdown</em>):</strong> Dedicated endpoints for remote single-device cutoff or automated batch sweeps of idle equipment, logging saved energy and carbon reduction.</p>
+                <p>• <strong>ESG Carbon Footprint Analytics:</strong> Automated calculation of CO₂ equivalent emissions (<strong>tCO₂e</strong>) using official Brazilian National Interconnected System (SIN) emission factors.</p>
+                <p>• <strong>Security (JWT + RBAC) & Error Handling:</strong> Role-based access control (<code>operador</code>, <code>analista</code>, <code>gerente</code>) and global exception middleware compliant with <strong>RFC 7807 (Problem Details)</strong>.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/EcoEnergy_ESG/EcoEnergy_Swagger.png" class="img-float-right" alt="Swagger UI Interface - EcoEnergy ESG API in .NET 8">
+
+                <p><strong>Engineering Challenges Overcome in .NET 8:</strong></p>
+                <p>• <strong>1. SDK & CLI Version Conflicts (.NET 8 vs .NET 10):</strong> Team members running newer .NET 10 SDKs hit runtime mismatches with global <code>dotnet-ef</code> targeting <code>net8.0</code>. Solved by standardizing <code>&lt;TargetFramework&gt;net8.0&lt;/TargetFramework&gt;</code>, pinning <code>dotnet-ef 8.0.10</code>, and isolating execution with official Docker images (<code>mcr.microsoft.com/dotnet/aspnet:8.0</code>).</p>
+                <p>• <strong>2. Design-Time EF Core Migrations:</strong> Implemented <code>IDesignTimeDbContextFactory&lt;DatabaseContext&gt;</code> to decouple migration generation from local active database instances, alongside generating the full SQL deployment script.</p>
+                <p>• <strong>3. Hybrid Database Architecture (SQL Server 2022 + In-Memory):</strong> Configurable switching via <code>appsettings.json</code> between production <strong>SQL Server 2022</strong> (Docker Compose) and seeded <strong>In-Memory</strong> mode for zero-friction evaluation.</p>
+                <p>• <strong>4. End-to-End Testability (16/16 xUnit Tests):</strong> Structured <code>DbContext</code> with <code>virtual DbSet</code> for clean <strong>Moq</strong> unit tests and real HTTP pipeline integration tests with <code>WebApplicationFactory&lt;Program&gt;</code> verifying JWT auth, versioning, and 200 OK responses across every controller.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <p><strong>Results & Deliverables:</strong> Delivered with <strong>0 build errors</strong>, <strong>16/16 automated xUnit tests passing</strong>, <strong>multi-stage Dockerfile</strong> + <strong>Docker Compose</strong>, ready-to-import <strong>Postman/Insomnia</strong> collections, and interactive <strong>Swagger UI</strong> documentation.</p>
+            `
+        }
     }
 };
 
