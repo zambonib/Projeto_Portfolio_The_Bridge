@@ -964,6 +964,98 @@ const projectsDB = {
                 <p><strong>Results & Deliverables:</strong> Delivered with <strong>0 build errors</strong>, <strong>16/16 automated xUnit tests passing</strong>, <strong>multi-stage Dockerfile</strong> + <strong>Docker Compose</strong>, ready-to-import <strong>Postman/Insomnia</strong> collections, and interactive <strong>Swagger UI</strong> documentation.</p>
             `
         }
+    },
+
+    'assinaja': {
+        image: "../static/assets/AssinaJa/AssinaJa_Dashboard.png",
+        video: null,
+        animation: null,
+
+        pt: {
+            title: "AssinaJÁ — App Mobile Nativo de Assinatura Eletrônica & Digital de Documentos",
+            subtitle: "✒️ Challenge FIAP • Android Nativo • Kotlin • Jetpack Compose • Room (SQLite) • Engine PDF Forense (SHA-256)",
+            technologies: "Kotlin, Android Nativo, Jetpack Compose, Material Design 3, Navigation Compose, Room (SQLite), MVVM, Repository Pattern, Retrofit (API-ready), PdfRenderer, PdfDocument, Canvas, SHA-256 (MessageDigest)",
+            year: "2026",
+            description: `
+                <p><strong>Resumo do Projeto & Desafio FIAP:</strong> O <strong>AssinaJÁ</strong> é um aplicativo Android nativo desenvolvido em <strong>Kotlin e Jetpack Compose</strong> para o <strong>Challenge da FIAP</strong>, criado para resolver a burocracia e lentidão na formalização e assinatura de documentos técnicos e corporativos em formato PDF. Projetado com arquitetura <em>mobile-first</em> e identidade visual própria (Vinho Nobre e Dourado Champagne), o app permite conduzir todo o ciclo de vida documental — do upload ao manifesto forense final — diretamente na palma da mão.</p>
+
+                <p><strong>A Dor do Mercado:</strong> Empresas perdem tempo precioso e travam fluxos operacionais com aprovações manuais, plataformas legadas engessadas com custos proibitivos por envelope e experiências mobile precárias — onde PDFs técnicos ficam desconfigurados, carimbos saem desalinhados e falta rastreabilidade jurídica confiável ponta a ponta.</p>
+
+                <img src="../static/assets/AssinaJa/AssinaJa_Login.png" class="img-float-right" alt="Tela de Login e Autenticação do AssinaJÁ">
+
+                <p><strong>Acesso Multi-Perfil, Isolamento & Conformidade Legal:</strong></p>
+                <p>• <strong>Perfis Gestor (Admin) e Signatário:</strong> Login unificado com isolamento estrito de documentos por usuário e troca rápida de credenciais para validação do fluxo corporativo.</p>
+                <p>• <strong>Validade Jurídica (MP 2.200-2/2001 & Lei nº 14.063/2020):</strong> Suporte às modalidades de <strong>Assinatura Eletrônica Simples</strong> (login, timestamp e Hash SHA-256), <strong>Avançada</strong> (rubrica manuscrita em Canvas + 2FA) e <strong>Qualificada ICP-Brasil</strong> (Certificado A1/A3 + PIN).</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/AssinaJa/AssinaJa_Campos_PDF.png" class="img-float-left" alt="Wizard Etapa 3 - Posicionamento Drag & Drop e Redimensionamento de Campos no PDF">
+
+                <p><strong>Wizard Guiado em 4 Etapas & Posicionamento Tátil no PDF:</strong></p>
+                <p>• <strong>1. Importação & Integridade:</strong> Seleção de PDFs técnicos do dispositivo com validação via <code>PdfRenderer</code> e cálculo imediato de <strong>Hash SHA-256</strong>.</p>
+                <p>• <strong>2. Gestão de Signatários & Papéis:</strong> Classificação dinâmica (<code>Contratante</code>, <code>Contratado</code>, <code>Testemunha</code>) com cadastro e edição diretamente no app.</p>
+                <p>• <strong>3. Posicionamento Drag & Drop + Redimensionamento:</strong> O gestor arrasta e redimensiona campos de <strong>Assinatura</strong> e <strong>Rubrica</strong> diretamente sobre as cláusulas e diagramas do PDF, com alça tátil de 3 riscos e trava inteligente de margens. As coordenadas são persistidas de forma relativa e normalizada (<code>0.0</code> a <code>1.0</code>), preservando a exatidão em qualquer resolução de tela.</p>
+                <p>• <strong>4. Disparo Idempotente:</strong> Revisão completa antes do envio com controle de idempotência (<code>dispatchIdempotencyKey</code>) evitando duplicidades.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/AssinaJa/AssinaJa_Documento_Assinado.png" class="img-float-right" alt="Documento Técnico Assinado com Hash SHA-256 e Protocolo">
+
+                <p><strong>Engine Nativa de Estampa Forense & Manifesto de Auditoria:</strong></p>
+                <p>• <strong>Carimbo Inteligente Automático:</strong> Ao assinar com traço manuscrito na tela, o motor nativo (<code>PdfDocument</code> + <code>Canvas</code>) grava visualmente a assinatura no PDF real injetando automaticamente <strong>CPF, data/hora e trecho do Hash SHA-256</strong>, eliminando erros de preenchimento manual.</p>
+                <p>• <strong>Versionamento & Manifesto Final:</strong> Controle de versões (<code>v1</code>, <code>v2</code>...), anexo automático da <strong>Página de Manifesto de Assinaturas e Trilha de Auditoria</strong> quando todos concluem, visualização em tela cheia com <em>pinch-to-zoom</em> e exportação direta para a pasta Downloads do Android.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <p><strong>Desafios de Engenharia Mobile Superados:</strong></p>
+                <p>• <strong>Renderização PDF Nativa sem WebViews:</strong> Uso direto das APIs <code>PdfRenderer</code> e <code>PdfDocument</code> do Android para garantir alta nitidez vetorial em documentos técnicos multipáginas sem perda de DPI.</p>
+                <p>• <strong>Edge-to-Edge & WindowInsets no Jetpack Compose:</strong> Calibração fina de espaçamentos e rodapé elevado no visualizador de PDF para impedir sobreposição com a barra de gestos do Android.</p>
+                <p>• <strong>Arquitetura Escalável (Offline-First → API-Ready):</strong> Persistência local estruturada em <strong>Room (SQLite)</strong> com padrão <strong>MVVM + Repository</strong> e interface Retrofit pronta para plugar em microsserviços REST na nuvem sem alterar a camada de UI.</p>
+            `
+        },
+
+        en: {
+            title: "AssinaJÁ — Native Android Digital Document Signature App",
+            subtitle: "✒️ FIAP Challenge • Native Android • Kotlin • Jetpack Compose • Room (SQLite) • Forensic PDF Engine (SHA-256)",
+            technologies: "Kotlin, Native Android, Jetpack Compose, Material Design 3, Navigation Compose, Room (SQLite), MVVM, Repository Pattern, Retrofit (API-ready), PdfRenderer, PdfDocument, Canvas, SHA-256 (MessageDigest)",
+            year: "2026",
+            description: `
+                <p><strong>Project Overview & FIAP Challenge:</strong> <strong>AssinaJÁ</strong> is a native Android application built with <strong>Kotlin and Jetpack Compose</strong> for the <strong>FIAP Challenge</strong>, engineered to eliminate friction in signing technical and corporate PDF documents. Designed with a <em>mobile-first</em> architecture and a refined brand identity (Deep Wine & Champagne Gold), the app delivers the entire document signing lifecycle—from PDF ingestion to forensic audit trails—directly on mobile devices.</p>
+
+                <p><strong>Market Pain:</strong> Companies lose valuable executive hours and stall deal closures due to slow manual approvals, rigid legacy platforms with high per-envelope fees, and poor mobile webviews where technical PDFs break, stamps misalign, and end-to-end legal traceability is lacking.</p>
+
+                <img src="../static/assets/AssinaJa/AssinaJa_Login.png" class="img-float-right" alt="AssinaJÁ Login and Authentication Screen">
+
+                <p><strong>Multi-Role Access, Isolation & Legal Compliance:</strong></p>
+                <p>• <strong>Manager (Admin) & Signer Roles:</strong> Unified login with strict per-user document isolation and quick credential switching for corporate workflow validation.</p>
+                <p>• <strong>Brazilian Legal Compliance (MP 2.200-2/2001 & Law 14.063/2020):</strong> Supports <strong>Simple Electronic Signatures</strong> (login, timestamp, SHA-256 hash), <strong>Advanced Signatures</strong> (handwritten Canvas signature + 2FA), and <strong>Qualified ICP-Brasil Digital Signatures</strong> (A1/A3 Certificate + PIN).</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/AssinaJa/AssinaJa_Campos_PDF.png" class="img-float-left" alt="Wizard Step 3 - Drag & Drop and Resizable Signature Fields on PDF">
+
+                <p><strong>4-Step Guided Wizard & Tactile PDF Field Placement:</strong></p>
+                <p>• <strong>1. PDF Import & Integrity Check:</strong> Device PDF picker validated via <code>PdfRenderer</code> with immediate <strong>SHA-256 hash</strong> computation.</p>
+                <p>• <strong>2. Signer & Role Management:</strong> Dynamic signer classification (<code>Contratante</code>, <code>Contratado</code>, <code>Testemunha</code>) with full in-app management.</p>
+                <p>• <strong>3. Drag & Drop + Resizable Fields:</strong> Managers drag and resize <strong>Signature</strong> and <strong>Initials</strong> boxes directly over technical clauses and diagrams using a 3-line tactile resize grip with smart margin locks. Coordinates are stored as normalized relative values (<code>0.0</code> to <code>1.0</code>), preserving exact placement across any screen size.</p>
+                <p>• <strong>4. Idempotent Dispatch:</strong> Full review screen with <code>dispatchIdempotencyKey</code> protection preventing duplicate requests.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/AssinaJa/AssinaJa_Documento_Assinado.png" class="img-float-right" alt="Signed Technical Document with SHA-256 Hash and Protocol">
+
+                <p><strong>Native Forensic Stamping Engine & Audit Manifest:</strong></p>
+                <p>• <strong>Smart Automated Stamp:</strong> Upon capturing the handwritten signature on Canvas, the native engine (<code>PdfDocument</code> + <code>Canvas</code>) stamps the actual PDF file while automatically injecting <strong>CPF, timestamp, and SHA-256 hash</strong>—eliminating manual input errors.</p>
+                <p>• <strong>Versioning & Final Manifest:</strong> Full version tracking (<code>v1</code>, <code>v2</code>...), automatic generation of an appended <strong>Signature Manifest & Audit Trail page</strong> once all signers complete, fullscreen <em>pinch-to-zoom</em> viewer, and 1-tap export to Android Downloads.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <p><strong>Mobile Engineering Challenges Overcome:</strong></p>
+                <p>• <strong>Native PDF Rendering without WebViews:</strong> Direct use of Android's <code>PdfRenderer</code> and <code>PdfDocument</code> APIs for crisp multi-page technical document rendering without DPI loss.</p>
+                <p>• <strong>Edge-to-Edge & WindowInsets in Jetpack Compose:</strong> Fine-tuned bottom bar spacing in the fullscreen PDF viewer to prevent overlaps with Android's system navigation gesture bar.</p>
+                <p>• <strong>Scalable Architecture (Offline-First → API-Ready):</strong> Structured local persistence with <strong>Room (SQLite)</strong>, <strong>MVVM + Repository Pattern</strong>, and Retrofit interfaces ready for seamless cloud REST API integration without touching the UI layer.</p>
+            `
+        }
     }
 };
 

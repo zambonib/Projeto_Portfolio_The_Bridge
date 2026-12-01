@@ -39,6 +39,7 @@ const translations = {
         "proj_10_tag": "NOC & Observabilidade Cloud", "proj_10_title": "NOC Híbrido: Observabilidade da OCI com Prometheus & Grafana",
         "proj_11_tag": "TaxTech • Node.js, Python & OCI", "proj_11_title": "Reforma Já: Inteligência Tributária, Calculadoras IBS/CBS & NFS-e SP",
         "proj_12_tag": "Global Solution FIAP • .NET 8 & ESG", "proj_12_title": "EcoEnergy ESG API: Eficiência Energética & IoT em .NET 8",
+        "proj_13_tag": "Challenge FIAP • Mobile Kotlin", "proj_13_title": "AssinaJÁ: App Android Nativo de Assinatura Digital de Documentos",
         "footer_dev": "Desenvolvido por Bruno Zamboni", "footer_motto": "Desenvolvemos muito além do software", "footer_rights": "Todos os direitos reservados a Dalzam 2026",
         "egg_1": "Parabéns, você encontrou um dos códigos escondidos neste portfólio!", "egg_2": 'Digite no seu teclado a qualquer momento o nome da empresa desenvolvedora <strong style="color: #39ff14;">dalzam</strong> e veja o que acontece.', "egg_3": 'Atenciosamente "O Arquiteto".',
         "terminal_welcome": "The Bridge System [Version 1.0.5]<br>Bem-vindo ao modo desenvolvedor.<br>Digite <span class='cmd-highlight'>'help'</span> para ver os comandos.<br><br>"
@@ -80,6 +81,7 @@ const translations = {
         "proj_10_tag": "NOC & Cloud Observability", "proj_10_title": "Hybrid NOC: OCI Observability with Prometheus & Grafana",
         "proj_11_tag": "TaxTech • Node.js, Python & OCI", "proj_11_title": "Reforma Já: Tax Intelligence, IBS/CBS Calculators & SP NFS-e",
         "proj_12_tag": "FIAP Global Solution • .NET 8 & ESG", "proj_12_title": "EcoEnergy ESG API: Energy Efficiency & IoT in .NET 8",
+        "proj_13_tag": "FIAP Challenge • Mobile Kotlin", "proj_13_title": "AssinaJÁ: Native Android Digital Document Signature App",
         "footer_dev": "Developed by Bruno Zamboni", "footer_motto": "We develop much more than software", "footer_rights": "All rights reserved to Dalzam 2026",
         "egg_1": "Congratulations, you found one of the hidden codes in this portfolio!", "egg_2": 'Type the name of the development company <strong style="color: #39ff14;">dalzam</strong> on your keyboard at any time and see what happens.', "egg_3": 'Sincerely "The Architect".',
         "terminal_welcome": "The Bridge System [Version 1.0.5]<br>Welcome to developer mode.<br>Type <span class='cmd-highlight'>'help'</span> to see commands.<br><br>"
@@ -238,6 +240,7 @@ function processCommand(cmd) {
             printToTerminal("> NOC OCI: Observabilidade híbrida (OCI + HomeLab) com Prometheus e Grafana.");
             printToTerminal("> REFORMA JÁ: Inteligência Tributária (Node.js, Python, MySQL, Proxmox -> OCI).");
             printToTerminal("> ECOENERGY ESG: Primeira Web API corporativa em .NET 8, Swagger, JWT & IoT.");
+            printToTerminal("> ASSINAJÁ: App Mobile Kotlin (Jetpack Compose) de Assinatura Digital de Documentos.");
             break;
         case '3': case 'contact':
             printToTerminal("<br>--- CONTATO ---", "#0ea5e9");
