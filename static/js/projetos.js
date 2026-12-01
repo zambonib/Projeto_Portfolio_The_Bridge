@@ -1056,6 +1056,104 @@ const projectsDB = {
                 <p>• <strong>Scalable Architecture (Offline-First → API-Ready):</strong> Structured local persistence with <strong>Room (SQLite)</strong>, <strong>MVVM + Repository Pattern</strong>, and Retrofit interfaces ready for seamless cloud REST API integration without touching the UI layer.</p>
             `
         }
+    },
+
+    'gastocerto': {
+        image: "../static/assets/GastoCerto/GastoCerto_Mobile.jpg",
+        video: null,
+        animation: null,
+
+        pt: {
+            title: "GastoCerto — Gestão Inteligente de Despensa, Mercado & Nutrição com IA",
+            subtitle: "🛒 PWA Mobile-First • Java 21 & Spring Boot 3 • React (Vite) • Google Gemini AI (RAG) • QR Code NFC-e SEFAZ • OCI",
+            technologies: "Java 21, Spring Boot 3, Spring Security (JWT + Google Sign-In), Spring Data JPA, Multi-tenancy, MySQL 8, React (Vite) Mobile-First PWA, Google Gemini Flash (RAG & Visão/Áudio), Web Speech API, Leitor QR Code NFC-e (SEFAZ-SP), Nginx, systemd, Oracle Cloud (OCI)",
+            year: "2026",
+            description: `
+                <p><strong>Resumo do Projeto & Dor do Mercado:</strong> Ir ao supermercado sem saber exatamente o que falta em casa gera compras por impulso, itens duplicados, desperdício de alimentos vencidos na geladeira e estouro do orçamento familiar. O <strong>GastoCerto</strong> foi criado com o propósito de revolucionar a rotina doméstica sob um lema claro: <em>"Você só vai ao mercado para gastar exatamente o necessário, sem desperdício de tempo nem de dinheiro"</em>. Combinando uma experiência <strong>Mobile-First PWA</strong> (com cara de app nativo e navegação Scaffold), backend corporativo em <strong>Java 21 + Spring Boot 3</strong> e <strong>Google Gemini AI</strong>, a plataforma integra controle de despensa, lista automática de compras, leitura de cupom fiscal da SEFAZ e consultoria nutricional inteligente.</p>
+
+                <p><strong>URL em Produção:</strong> <a href="https://dalzam.com.br/gastocerto/" target="_blank" style="color: #38bdf8; text-decoration: underline; font-weight: 700;">dalzam.com.br/gastocerto</a></p>
+
+                <p><strong>Principais Funcionalidades & Experiência Mobile-First:</strong></p>
+
+                <p><strong>Modo Casa vs. Modo Mercado (Operação Contextual):</strong> Ao abrir o aplicativo, o usuário escolhe instantaneamente onde está:</p>
+                <p>• <strong>Modo Casa (Despensa & Geladeira):</strong> Controle de estoque segmentado por ambiente (Geladeira, Armários e Limpeza), alertas proativos de itens parados há mais de 60 dias e cadastro sem atrito por <strong>Áudio (Web Speech API)</strong> ou <strong>Fotos</strong> processadas pelo <strong>Google Gemini Flash</strong> com técnica de <strong>Ancoragem (RAG)</strong> — injetando o catálogo do usuário no prompt para evitar duplicidades e passando sempre por uma tela de revisão antes de salvar.</p>
+                <p>• <strong>Modo Mercado (Lista Automática & Cupom Fiscal):</strong> Algoritmo inteligente que puxa automaticamente itens zerados ou abaixo de 30% da meta, estima o gasto total pelo preço médio histórico, permite <strong>exportar a lista em PDF para uso offline</strong> (plano B sem sinal no mercado) e oferece <strong>leitor de QR Code de Cupom Fiscal (NFC-e SEFAZ-SP)</strong> com tratamento preciso de produtos vendidos por <strong>KG vs. Unidade</strong>, atualizando todo o estoque doméstico em segundos.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/GastoCerto/GastoCerto_Financas.jpg" class="img-float-right" alt="GastoCerto - Painel de Gestão Financeira e Comparativo de Mercados">
+
+                <p><strong>Inteligência Financeira & Comparativo entre Mercados:</strong> Cada cupom escaneado alimenta o histórico de preços (<code>price_history</code>) por estabelecimento, entregando ao usuário total gasto no ciclo (15 ou 30 dias), ticket médio real, ranking de onde mais gastou e radar de ofertas para economizar nas próximas idas ao mercado.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/GastoCerto/GastoCerto_Calorias.jpg" class="img-float-left" alt="GastoCerto - Balanço Calórico e Análise Nutricional da Despensa">
+
+                <p><strong>Balanço Calórico & Reeducação Alimentar:</strong> Além da economia financeira, o GastoCerto acompanha o perfil nutricional real da despensa — somando as calorias disponíveis no estoque, calculando a média diária familiar, destacando itens mais calóricos e sinalizando produtos com selo de alto açúcar.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/GastoCerto/GastoCerto_IA.jpg" class="img-float-right" alt="GastoCerto - Consultoria Nutricional com IA Gemini para Troca de Alimentos">
+
+                <p><strong>Consultoria Nutricional & Chef Inteligente com Google Gemini AI:</strong> A partir dos itens reais disponíveis na casa do usuário, a IA gera um parecer metabólico personalizado, sugere trocas inteligentes de alimentos ultraprocessados por opções menos calóricas com justificativa nutricional e propõe receitas práticas utilizando ingredientes que já estão na geladeira.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <p><strong>Arquitetura, Segurança Multi-Tenant & Infraestrutura na OCI:</strong></p>
+                <p>• <strong>Isolamento Multi-Tenant & Autenticação:</strong> Login integrado via <strong>Google Sign-In (Firebase Auth)</strong> aliado a <strong>JWT</strong> no backend Spring Boot, garantindo isolamento absoluto dos estoques, históricos e finanças de cada família no <strong>MySQL 8</strong>.</p>
+                <p>• <strong>Produção Isolada na Oracle Cloud (OCI):</strong> Implantado em servidor Ubuntu na OCI em coexistência limpa com outras aplicações corporativas (como Meu Bolso e Reforma Já), rodando em porta dedicada (<code>:8082</code> via <code>systemd</code>), banco isolado (<code>gastocerto_db</code>), terminação SSL Let's Encrypt via <strong>Nginx Reverse Proxy</strong> (<code>/gastocerto/</code>) e monitorado 24/7 pelo <strong>NOC Prometheus + Grafana</strong>.</p>
+
+                <p><strong>Links Oficiais do Projeto:</strong></p>
+                <p>• <strong>Repositório no GitHub:</strong> <a href="https://github.com/zambonib/gastocerto" target="_blank" style="color: #39ff14; text-decoration: underline; font-weight: 600;">github.com/zambonib/gastocerto</a></p>
+                <p>• <strong>Aplicação em Produção:</strong> <a href="https://dalzam.com.br/gastocerto/" target="_blank" style="color: #38bdf8; text-decoration: underline; font-weight: 600;">dalzam.com.br/gastocerto</a></p>
+            `
+        },
+
+        en: {
+            title: "GastoCerto — Smart Pantry, Grocery & Nutrition Management with AI",
+            subtitle: "🛒 Mobile-First PWA • Java 21 & Spring Boot 3 • React (Vite) • Google Gemini AI (RAG) • SEFAZ NFC-e QR Code • OCI",
+            technologies: "Java 21, Spring Boot 3, Spring Security (JWT + Google Sign-In), Spring Data JPA, Multi-tenancy, MySQL 8, React (Vite) Mobile-First PWA, Google Gemini Flash (RAG & Vision/Audio), Web Speech API, SEFAZ-SP NFC-e QR Code Parser, Nginx, systemd, Oracle Cloud (OCI)",
+            year: "2026",
+            description: `
+                <p><strong>Project Overview & Market Pain:</strong> Going to the grocery store without real visibility into home inventory leads to impulse buying, duplicate items, expired food waste, and blown household budgets. <strong>GastoCerto</strong> was built around a clear mission: <em>"Go to the supermarket only to buy exactly what you need—no wasted time, no wasted money."</em> Blending a native-feeling <strong>Mobile-First PWA</strong>, a robust <strong>Java 21 + Spring Boot 3</strong> backend, and <strong>Google Gemini AI</strong>, it unifies home pantry inventory, automated shopping lists, SEFAZ fiscal receipt scanning, and AI nutritional consulting.</p>
+
+                <p><strong>Production URL:</strong> <a href="https://dalzam.com.br/gastocerto/" target="_blank" style="color: #38bdf8; text-decoration: underline; font-weight: 700;">dalzam.com.br/gastocerto</a></p>
+
+                <p><strong>Core Features & Mobile-First Experience:</strong></p>
+
+                <p><strong>Home Mode vs. Market Mode (Context-Aware Operation):</strong></p>
+                <p>• <strong>Home Mode (Pantry & Fridge):</strong> Location-based inventory (Fridge, Pantry, Cleaning), 60-day stale item alerts, and frictionless item logging via <strong>Voice (Web Speech API)</strong> or <strong>Photos</strong> powered by <strong>Google Gemini Flash</strong> with <strong>Context Anchoring (RAG)</strong>—injecting the user's existing catalog into the prompt to prevent duplicate entries, with a confirmation screen before persisting.</p>
+                <p>• <strong>Market Mode (Smart List & Fiscal Receipt Scanner):</strong> Automatically builds shopping lists from depleted or low-stock (<30%) items, forecasts total spend from historical average prices, supports <strong>offline PDF export</strong> for supermarkets with poor signal, and parses <strong>SEFAZ-SP NFC-e QR Codes</strong> (accurately handling weight-based KG vs. unit items) to restock home inventory in seconds.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/GastoCerto/GastoCerto_Financas.jpg" class="img-float-right" alt="GastoCerto - Financial Analytics and Supermarket Price Comparison">
+
+                <p><strong>Spend Analytics & Supermarket Price Comparison:</strong> Every scanned receipt feeds a per-store <code>price_history</code>, providing cycle spend totals (15 or 30 days), real average ticket, top-spend supermarket rankings, and deal radar insights.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/GastoCerto/GastoCerto_Calorias.jpg" class="img-float-left" alt="GastoCerto - Caloric Balance and Pantry Nutrition Analytics">
+
+                <p><strong>Caloric Balance & Nutritional Insights:</strong> Tracks total available pantry calories, daily household caloric averages, highest-calorie stock items, and high-sugar badges to support healthier eating habits alongside financial savings.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/GastoCerto/GastoCerto_IA.jpg" class="img-float-right" alt="GastoCerto - AI Nutrition Consulting with Google Gemini">
+
+                <p><strong>AI Nutrition Consulting & Smart Chef (Google Gemini):</strong> Analyzes the household's real pantry stock to deliver personalized metabolic feedback, healthier low-calorie swaps with nutritional justification, and practical meal suggestions using ingredients already on hand.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <p><strong>Architecture, Multi-Tenant Security & OCI Production Infrastructure:</strong></p>
+                <p>• <strong>Multi-Tenant Isolation & Auth:</strong> <strong>Google Sign-In (Firebase Auth)</strong> integrated with <strong>Spring Security JWT</strong>, enforcing strict per-household data isolation in <strong>MySQL 8</strong>.</p>
+                <p>• <strong>Isolated Production on Oracle Cloud (OCI):</strong> Deployed on an Ubuntu OCI server coexisting cleanly with Meu Bolso and Reforma Já on a dedicated API port (<code>:8082</code> via <code>systemd</code>), isolated database (<code>gastocerto_db</code>), SSL Let's Encrypt via <strong>Nginx Reverse Proxy</strong> (<code>/gastocerto/</code>), and monitored 24/7 by our <strong>Prometheus + Grafana NOC</strong>.</p>
+
+                <p><strong>Official Project Links:</strong></p>
+                <p>• <strong>GitHub Repository:</strong> <a href="https://github.com/zambonib/gastocerto" target="_blank" style="color: #39ff14; text-decoration: underline; font-weight: 600;">github.com/zambonib/gastocerto</a></p>
+                <p>• <strong>Production URL:</strong> <a href="https://dalzam.com.br/gastocerto/" target="_blank" style="color: #38bdf8; text-decoration: underline; font-weight: 600;">dalzam.com.br/gastocerto</a></p>
+            `
+        }
     }
 };
 
