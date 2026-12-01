@@ -112,6 +112,11 @@ const cvData = {
                 name: "NOC Híbrido OCI – Prometheus & Grafana (2026)",
                 tech: "Prometheus, Grafana, Oracle Cloud (OCI), Proxmox LXC, Network Security Groups, Linux",
                 description: "Arquitetura híbrida de observabilidade monitorando servidor de produção na nuvem Oracle a partir de container LXC no HomeLab. Hardening com NSG e iptables eliminando exposição de métricas críticas e vulnerabilidades."
+            },
+            {
+                name: "Reforma Já – Inteligência Tributária (2026)",
+                tech: "Node.js v20, Python, MySQL 8, AES-256-GCM, mTLS/XMLDSig, Proxmox VE, OCI, Nginx, PM2",
+                description: "Plataforma TaxTech com scraping multi-fonte e backfill retroativo, calculadoras oficiais IBS/CBS (LC 214/2025) e integração SOAP NFS-e SP via Certificado A1. Fluxo completo Homologação (Proxmox) → GitHub → Produção (OCI)."
             }
         ],
 
@@ -246,6 +251,11 @@ const cvData = {
                 name: "Hybrid OCI NOC – Prometheus & Grafana (2026)",
                 tech: "Prometheus, Grafana, Oracle Cloud (OCI), Proxmox LXC, Network Security Groups, Linux",
                 description: "Hybrid observability architecture monitoring live production cloud instance on OCI from on-premise HomeLab Proxmox LXC. Hardened with NSG and iptables shielding critical telemetry endpoints and attack surface."
+            },
+            {
+                name: "Reforma Já – Tax Intelligence Platform (2026)",
+                tech: "Node.js v20, Python, MySQL 8, AES-256-GCM, mTLS/XMLDSig, Proxmox VE, OCI, Nginx, PM2",
+                description: "TaxTech platform with multi-source scraping and retroactive backfill, official IBS/CBS calculators (LC 214/2025), and São Paulo NFS-e SOAP integration via A1 Certificate. Full pipeline Staging (Proxmox) → GitHub → Production (OCI)."
             }
         ],
 

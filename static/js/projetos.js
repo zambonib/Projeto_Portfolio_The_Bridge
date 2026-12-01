@@ -752,7 +752,145 @@ const projectsDB = {
             `
         }
     }
+,
 
+    'reformaja': {
+        image: "../static/assets/ReformaJa/ReformaJa_Homepage.png",
+        video: null,
+        animation: null,
+
+        pt: {
+            title: "Reforma Já — Inteligência Tributária, Radar Legislativo & Automação Fiscal",
+            subtitle: "⚖️ TaxTech • Node.js v20 • Python Scraping • MySQL 8 • Calculadoras IBS/CBS • NFS-e SP (A1/mTLS) • Proxmox → OCI",
+            technologies: "Node.js (v20 LTS), Express.js, Python 3.12 (Requests, BeautifulSoup4, PyMySQL, Cryptography), OpenSSL 3 (mTLS + XMLDSig), AES-256-GCM, MySQL 8.0, JWT, BCrypt, Helmet, Tailwind CSS, Proxmox VE, Oracle Cloud (OCI), Nginx, PM2, Git/GitHub",
+            year: "2026",
+            description: `
+                <p><strong>Resumo do Projeto & Dor do Mercado:</strong> O Brasil possui um dos sistemas tributários mais complexos do planeta, com <strong>mais de 40 novas normas fiscais publicadas por dia útil</strong> entre as esferas Federal, Estadual e Municipal, fazendo com que empresas gastem em média <strong>1.500 horas/ano</strong> apenas com obrigações acessórias. Com a chegada da <strong>Reforma Tributária sobre o Consumo (EC 132/2023 e LC 214/2025)</strong> e a convivência simultânea entre os tributos atuais (ICMS, ISS, PIS, COFINS) e o novo IVA Dual (<strong>IBS, CBS e Imposto Seletivo</strong>), nasceu o <strong>Reforma Já</strong>: uma plataforma autônoma de inteligência contábil, monitoramento normativo em tempo real, simuladores oficiais e automação fiscal para contadores e empresários.</p>
+
+                <p><strong>URL em Produção:</strong> <a href="https://dalzam.com.br/reformaja/" target="_blank" style="color: #38bdf8; text-decoration: underline; font-weight: 700;">dalzam.com.br/reformaja</a></p>
+
+                <p><strong>Desenvolvimento, Engenharia & Principais Funcionalidades:</strong></p>
+
+                <img src="../static/assets/ReformaJa/ReformaJa_Indisponibilidade.png" class="img-float-right" alt="Monitoramento de Disponibilidade (Uptime Ticker) detectando instabilidade no DOU">
+
+                <p><strong>Radar Legislativo Multi-Fonte & Uptime Ticker:</strong> Construído com backend em <strong>Node.js (v20 LTS + Express)</strong> e robôs coletores resilientes em <strong>Python</strong> (<code>Requests</code>, <code>BeautifulSoup4</code> e <code>PyMySQL</code>), o sistema monitora continuamente fontes oficiais heterogêneas (DOU, DOE-SP, DOC-SP, Receita Federal, Ministério da Fazenda, PGFN, Gov.br e SEFAZ-SP). O cabeçalho conta com um letreiro ao vivo (<em>Uptime Ticker</em>) que monitora a disponibilidade e latência dos órgãos públicos — alertando imediatamente em vermelho caso algum portal como o DOU fique indisponível ou em timeout.</p>
+
+                <p><strong>Motor de Ingestão Inteligente com Backfill Retroativo:</strong> Caso algum portal governamental saia do ar temporariamente, o robô calcula automaticamente a lacuna de dias desde a última sincronização bem-sucedida e percorre páginas históricas para recuperar 100% das normas sem perdas.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/ReformaJa/ReformaJa_Feeds.png" class="img-float-left" alt="Feeds de Publicações Tributárias traduzidas em linguagem prática">
+
+                <p><strong>Tradução do "Juridiquês" & Filtros por Perfil Fiscal:</strong> Cada norma capturada é estruturada em cards 360° com linguagem clara e acionável (<em>O que mudou</em>, <em>Quem é impactado</em> e <em>O que fazer</em>), permitindo filtrar instantaneamente por Regime Tributário (MEI, Simples Nacional, Lucro Presumido, Lucro Real), Setor Econômico, Esfera e Órgão Regulador, com design <strong>Glassmorphism Claro</strong> responsivo para desktop e mobile.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/ReformaJa/ReformaJa_Calc_CBS.png" class="img-float-right" alt="Calculadoras de Tributos da Reforma: IBS, CBS e DANFSe">
+
+                <p><strong>Calculadoras Oficiais da Reforma Tributária (IBS / CBS / DANFSe):</strong> Módulo interativo baseado nos algoritmos oficiais de código aberto da <strong>Receita Federal e Serpro (LC 214/2025)</strong>, oferecendo:</p>
+                <p>• <strong>Regime Regular (Lucro Real/Presumido):</strong> Simulação de alíquotas de referência, período de transição 2026, reduções de 30%/60%/100% e Imposto Seletivo (IS).</p>
+                <p>• <strong>Simples Nacional & Créditos B2B:</strong> Comparativo estratégico entre recolher no DAS Unificado ou destacar IBS/CBS por fora para manter competitividade em vendas B2B.</p>
+                <p>• <strong>Simulador DANFSe:</strong> Espelho visual da nova nota fiscal de serviços com impressão direta.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/ReformaJa/ReformaJa_NFSe.png" class="img-float-left" alt="Integração WebService NFS-e Prefeitura de São Paulo com Certificado A1">
+
+                <p><strong>Integração WebService NFS-e São Paulo (Certificado A1, AES-256-GCM & mTLS):</strong> Um dos maiores desafios técnicos do projeto foi integrar diretamente ao WebService SOAP oficial da Prefeitura de São Paulo (<code>lotenfe.asmx</code>) sem depender de APIs pagas de terceiros. Implementamos um cofre criptografado em <strong>AES-256-GCM</strong> (armazenado fora da área pública) para o <strong>Certificado Digital A1 (<code>.pfx</code>/<code>.p12</code>)</strong> do contador, com suporte a certificados ICP-Brasil legados no OpenSSL 3, autenticação mútua <strong>mTLS</strong> e assinatura digital <strong>XMLDSig (RSA-SHA1)</strong> para consulta e download oficial de NFS-e em XML e CSV.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/ReformaJa/ReformaJa_Moderacao.png" class="img-float-right" alt="Painel Administrativo - Feeds e Moderação de Relevância">
+
+                <p><strong>Painel Administrativo, Curadoria & Inteligência Comercial B2B:</strong> Protegido com autenticação <strong>JWT</strong>, senhas em <strong>BCrypt</strong>, <strong>Helmet</strong> e <em>Rate Limiting</em>, o painel entrega governança total ao contador:</p>
+                <p>• <strong>Moderação Inteligente & Blacklist:</strong> Liberação automática de normas relevantes com filtro dinâmico de palavras-chave ignoradas e <strong>ciclo de vida configurável</strong> (padrão 90 dias com arquivamento automático).</p>
+                <p>• <strong>Analytics Consolidado por IP Único & Leads B2B:</strong> Monitoramento de visitantes online, termos buscados, interesses por IP e gestão de diagnósticos fiscais com contato direto via WhatsApp.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/ReformaJa/ReformaJa_BaseConhecimento.png" class="img-float-left" alt="Base de Conhecimento Tributário e FAQ">
+
+                <p><strong>Base de Conhecimento (FAQ) & Tags de Aplicabilidade:</strong> Módulo completo para o escritório publicar orientações práticas, base legal (EC 132/2023, resoluções CGSN, NFTS) e gerenciar dinamicamente as tags de enquadramento fiscal da plataforma.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <p><strong>Controle de Versões, Homologação (Proxmox) & Deploy em Produção (OCI):</strong></p>
+                <p>• <strong>Versionamento Disciplinado (Git & GitHub):</strong> Todo o ciclo de evolução do Reforma Já — desde o MVP inicial até os módulos de Calculadoras RTC e PoC de NFS-e — foi gerenciado via <strong>Git/GitHub</strong> com commits rastreáveis, documentação viva em <code>README.md</code> e proteção rigorosa no <code>.gitignore</code> impedindo o versionamento acidental de segredos, cofres (<code>.vault/</code>) e certificados digitais (<code>*.pfx</code> / <code>*.p12</code>).</p>
+                <p>• <strong>Ambiente de Homologação no Proxmox VE:</strong> Antes de qualquer publicação, todas as novas funcionalidades, testes de scraping e provas de conceito (como a integração SOAP/mTLS da Prefeitura de SP) são desenvolvidas e validadas em uma <strong>Máquina Virtual Ubuntu dedicada rodando no cluster Proxmox VE on-premise</strong>, espelhando o comportamento real de banco e serviços.</p>
+                <p>• <strong>Deploy em Produção na Oracle Cloud (OCI):</strong> Após homologado no Proxmox e versionado na branch <code>main</code> do GitHub, o código é promovido para o servidor de produção na <strong>Oracle Cloud Infrastructure (OCI)</strong> via <code>git pull</code>, rodando sob <strong>Nginx (Reverse Proxy no subcaminho <code>/reformaja/</code>)</strong>, gerenciamento de processos via <strong>PM2</strong> (coexistindo com outras aplicações críticas como o Meu Bolso e Bots de WhatsApp com zero downtime), rotinas automatizadas no <strong>Cron</strong> e banco de dados <strong>MySQL 8.0</strong> isolado (<code>db_reformaja</code>).</p>
+
+                <p><strong>Links Oficiais do Projeto:</strong></p>
+                <p>• <strong>Repositório no GitHub:</strong> <a href="https://github.com/zambonib/reformaja" target="_blank" style="color: #39ff14; text-decoration: underline; font-weight: 600;">github.com/zambonib/reformaja</a></p>
+                <p>• <strong>Aplicação em Produção:</strong> <a href="https://dalzam.com.br/reformaja/" target="_blank" style="color: #38bdf8; text-decoration: underline; font-weight: 600;">dalzam.com.br/reformaja</a></p>
+            `
+        },
+
+        en: {
+            title: "Reforma Já — Tax Intelligence, Legislative Radar & Fiscal Automation",
+            subtitle: "⚖️ TaxTech • Node.js v20 • Python Scraping • MySQL 8 • IBS/CBS Calculators • SP NFS-e (A1/mTLS) • Proxmox → OCI",
+            technologies: "Node.js (v20 LTS), Express.js, Python 3.12 (Requests, BeautifulSoup4, PyMySQL, Cryptography), OpenSSL 3 (mTLS + XMLDSig), AES-256-GCM, MySQL 8.0, JWT, BCrypt, Helmet, Tailwind CSS, Proxmox VE, Oracle Cloud (OCI), Nginx, PM2, Git/GitHub",
+            year: "2026",
+            description: `
+                <p><strong>Project Overview & Market Pain:</strong> Brazil operates one of the most complex tax systems in the world, publishing <strong>over 40 new fiscal regulations every business day</strong> across Federal, State, and Municipal levels, requiring companies to spend an average of <strong>1,500 hours/year</strong> on tax compliance. With the arrival of Brazil's <strong>Consumption Tax Reform (EC 132/2023 & LC 214/2025)</strong> and the dual transition period combining legacy taxes (ICMS, ISS, PIS, COFINS) with the new Dual VAT (<strong>IBS, CBS, and Selective Tax</strong>), <strong>Reforma Já</strong> was engineered as an autonomous tax intelligence hub, real-time legislative radar, official simulator, and fiscal automation platform for accountants and business owners.</p>
+
+                <p><strong>Production URL:</strong> <a href="https://dalzam.com.br/reformaja/" target="_blank" style="color: #38bdf8; text-decoration: underline; font-weight: 700;">dalzam.com.br/reformaja</a></p>
+
+                <p><strong>Engineering & Core Capabilities:</strong></p>
+
+                <img src="../static/assets/ReformaJa/ReformaJa_Indisponibilidade.png" class="img-float-right" alt="Real-time Uptime Ticker catching government portal downtime">
+
+                <p><strong>Multi-Source Legislative Radar & Live Uptime Ticker:</strong> Powered by a <strong>Node.js (v20 LTS + Express)</strong> backend and resilient <strong>Python</strong> scraping bots (<code>Requests</code>, <code>BeautifulSoup4</code>, <code>PyMySQL</code>), the platform continuously monitors heterogeneous official gazettes and portals (DOU, DOE-SP, DOC-SP, Federal Revenue, Ministry of Finance, PGFN, Gov.br, and SEFAZ-SP). A live header <em>Uptime Ticker</em> tracks availability and latency of public portals—instantly flagging outages or timeouts in real time.</p>
+
+                <p><strong>Smart Ingestion Engine with Retroactive Backfill:</strong> Whenever an external government portal goes offline, the ingestion engine automatically calculates the gap in days since the last successful sync and crawls historical pages to guarantee 100% regulatory coverage with zero missed norms.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/ReformaJa/ReformaJa_Feeds.png" class="img-float-left" alt="Tax Publication Feeds translated into actionable guidance">
+
+                <p><strong>Actionable Tax Intelligence & Profile Filtering:</strong> Complex legal jargon is translated into structured 360° cards (<em>What changed</em>, <em>Who is impacted</em>, and <em>Action required</em>), filterable by Tax Regime (MEI, Simples Nacional, Presumed Profit, Real Profit), Economic Sector, and Regulatory Agency, wrapped in a responsive <strong>Light Glassmorphism</strong> UI.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/ReformaJa/ReformaJa_Calc_CBS.png" class="img-float-right" alt="Tax Reform Calculators: IBS, CBS, and DANFSe">
+
+                <p><strong>Official Tax Reform Calculators (IBS / CBS / DANFSe):</strong> Interactive simulation suite built upon the official open-source algorithms from <strong>Receita Federal and Serpro (LC 214/2025)</strong>:</p>
+                <p>• <strong>Regular Regime:</strong> Reference rates, 2026 transition test phase, 30%/60%/100% rate reductions, and Selective Tax (IS).</p>
+                <p>• <strong>Simples Nacional & B2B Credits:</strong> Strategic comparison between Unified DAS vs. separate IBS/CBS payment to preserve B2B tax-credit competitiveness.</p>
+                <p>• <strong>DANFSe Simulator:</strong> Live visual invoice preview with print support.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/ReformaJa/ReformaJa_NFSe.png" class="img-float-left" alt="São Paulo Municipality NFS-e WebService Integration with A1 Digital Certificate">
+
+                <p><strong>São Paulo NFS-e SOAP Integration (A1 Digital Certificate, AES-256-GCM & mTLS):</strong> A key engineering milestone was integrating directly with São Paulo's official SOAP WebService (<code>lotenfe.asmx</code>) without paid third-party intermediaries. We engineered an encrypted <strong>AES-256-GCM vault</strong> (stored outside the public web root) for the accountant's <strong>ICP-Brasil A1 Digital Certificate (<code>.pfx</code>/<code>.p12</code>)</strong>, supporting legacy OpenSSL 3 ciphers, <strong>mTLS</strong> mutual authentication, and <strong>XMLDSig (RSA-SHA1)</strong> digital signatures to query and export issued/received invoices in XML and CSV.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/ReformaJa/ReformaJa_Moderacao.png" class="img-float-right" alt="Admin Panel - Feeds and Relevance Moderation">
+
+                <p><strong>Admin Panel, Automated Curation & B2B Commercial Analytics:</strong> Secured via <strong>JWT</strong>, <strong>BCrypt</strong>, <strong>Helmet</strong>, and Rate Limiting:</p>
+                <p>• <strong>Smart Moderation & Blacklist:</strong> Auto-publishes relevant tax norms while filtering out noise via dynamic admin-managed ignored keywords and configurable <strong>90-day lifecycle expiration</strong>.</p>
+                <p>• <strong>Unique-IP Analytics & B2B Leads:</strong> Tracks active online visitors, search terms, consolidated per-IP interest profiles, and fiscal diagnostic leads with 1-click WhatsApp outreach.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <img src="../static/assets/ReformaJa/ReformaJa_BaseConhecimento.png" class="img-float-left" alt="Tax Knowledge Base and FAQ">
+
+                <p><strong>Knowledge Base (FAQ) & Applicability Tags:</strong> Full CMS for publishing practical accounting guidance, legal references (EC 132/2023, CGSN resolutions, NFTS), and dynamically managing applicability tags across the portal.</p>
+
+                <div class="clear" style="margin-bottom: 15px;"></div>
+
+                <p><strong>Version Control, Staging (Proxmox) & Production Deployment (OCI):</strong></p>
+                <p>• <strong>Disciplined Versioning (Git & GitHub):</strong> Every iteration—from initial MVP to RTC Calculators and NFS-e PoC—was managed through <strong>Git/GitHub</strong> with clean commit history, live <code>README.md</code> documentation, and strict <code>.gitignore</code> rules protecting vaults (<code>.vault/</code>) and digital certificates (<code>*.pfx</code> / <code>*.p12</code>) from ever leaking into source control.</p>
+                <p>• <strong>Homologation Environment on Proxmox VE:</strong> All new features, scraper adjustments, and cryptographic PoCs (such as the SOAP/mTLS São Paulo integration) are first built and validated inside a dedicated <strong>Ubuntu VM on an on-premise Proxmox VE cluster</strong> mirroring production behavior.</p>
+                <p>• <strong>Production Deploy on Oracle Cloud (OCI):</strong> Once validated in Proxmox and merged to <code>origin/main</code>, releases are deployed to an <strong>Oracle Cloud Infrastructure (OCI)</strong> Ubuntu server via <code>git pull</code>, served through <strong>Nginx Reverse Proxy (<code>/reformaja/</code> subpath)</strong>, orchestrated by <strong>PM2</strong> (coexisting with zero downtime alongside Meu Bolso and WhatsApp bots), scheduled via <strong>Cron</strong>, and backed by an isolated <strong>MySQL 8.0</strong> database (<code>db_reformaja</code>).</p>
+
+                <p><strong>Official Project Links:</strong></p>
+                <p>• <strong>GitHub Repository:</strong> <a href="https://github.com/zambonib/reformaja" target="_blank" style="color: #39ff14; text-decoration: underline; font-weight: 600;">github.com/zambonib/reformaja</a></p>
+                <p>• <strong>Production URL:</strong> <a href="https://dalzam.com.br/reformaja/" target="_blank" style="color: #38bdf8; text-decoration: underline; font-weight: 600;">dalzam.com.br/reformaja</a></p>
+            `
+        }
+    }
 };
 
 /* ======================================================= */
